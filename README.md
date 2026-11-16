@@ -21,6 +21,8 @@ A client-side Fabric addon for [Voxy](https://modrinth.com/mod/voxy) that bends 
 
 ## Installation
 
+Available at: https://www.curseforge.com/minecraft/mc-mods/voxy-curved
+
 Download the jar from the [Modrinth page](https://modrinth.com/mod/world-curvature-mod-for-voxy) or the Releases tab and put it in your `mods` folder next to Voxy and Sodium.
 
 ## Building
